@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-04
+### Changed
+- Locks development dependencies for the `arm64-darwin` and `x86_64-linux` platforms only, the same as the apps.
+
 ### Added
 
 - Appraisal with Ruby and Rails matrix testing
